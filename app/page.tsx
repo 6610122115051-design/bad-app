@@ -24,22 +24,22 @@ export default function LoginPage() {
           <div className="mb-4">
             <label className="block text-sm font-medium text-gray-700">Username</label>
             <input
-              type="text"
-              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 text-black"
-              value={username}
-              onChange={(e) => setUsername(e.target.get("value"))}
-              placeholder="admin"
-            />
+  type="text"
+  className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 text-black"
+  value={username}
+  onChange={(e) => setUsername(e.target.value)} // แก้เป็น .value
+  placeholder="admin"
+/>
           </div>
           <div className="mb-6">
             <label className="block text-sm font-medium text-gray-700">Password</label>
-            <input
-              type="password"
-              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 text-black"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              placeholder="••••••••"
-            />
+           <input
+  type="password"
+  className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 text-black"
+  value={password}
+  onChange={(e) => setPassword(e.target.value)} // ใช้ .value เช่นกัน
+  placeholder="••••••••"
+/>
           </div>
           <button
             type="submit"
